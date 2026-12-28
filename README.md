@@ -1,6 +1,6 @@
-# C# Personal Task Manager
+C# Personal Task Manager
 
-## Project Overview
+Project Overview
 
 The C# Personal Task Manager is a console-based application developed to practise C# programming and object-oriented software development.
 
@@ -8,7 +8,8 @@ The application is designed to help users organise and manage everyday tasks thr
 
 This project is part of my personal software development programme, where I apply programming concepts by building practical applications.
 
-## Planned Features
+
+Planned Features
 
 The application is expected to support the following features:
 
@@ -19,12 +20,14 @@ The application is expected to support the following features:
 - Save tasks to a file.
 - Load previously saved tasks.
 
-## Technologies Used
+
+Technologies Used
 
 - C#
 - .NET
 
-## Programming Concepts
+
+Programming Concepts
 
 This project will provide practical experience with:
 
@@ -38,14 +41,16 @@ This project will provide practical experience with:
 - Exception handling.
 - Object-oriented programming.
 
-## How to Run
 
-### Requirements
+How to Run
+
+Requirements
 
 - .NET SDK installed.
 - Visual Studio Code or another compatible C# development environment.
 
-### Running the Application
+
+Running the Application
 
 1. Clone this repository.
 2. Open the project folder in your code editor.
@@ -56,7 +61,7 @@ This project will provide practical experience with:
 dotnet run --project ./PersonalTaskManager
 ```
 
-## Development Status
+Development Status
 
 **Current Status: Initial Project Setup Completed**
 
@@ -64,8 +69,7 @@ The console application has been created and successfully tested.
 
 Core functionality is currently under development. Features will be implemented and documented progressively.
 
-## Author
-
-**Tamuno Godfrey**
+Author:
+Tamuno Godfrey
 
 GitHub: [Tamuno47](https://github.com/Tamuno47)
